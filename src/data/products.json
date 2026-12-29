@@ -1,6 +1,21 @@
 [
  {
   "store": "shopee",
+  "price": 178.51,
+  "oldPrice": null,
+  "url": "https://s.shopee.com.br/907uZ5oqQ8",
+  "source": "group",
+  "time": "2026-12-29T21:56:40.524Z",
+  "coupon": null,
+  "name": "Gabinete Gamer Acegeek Ori, Rainbow, Mini-Tower, Lateral e Vidro, Com 3 Fans, Preto, AG-ORI-BK-3F",
+  "image": "/fotos/p127.webp",
+  "canonical": "https://shopee.com.br/product/627750190/58258581552",
+  "code": "shopee-627750190-58258581552",
+  "note": "",
+  "id": "p127"
+ },
+ {
+  "store": "shopee",
   "price": 14.99,
   "oldPrice": 18.97,
   "url": "https://s.shopee.com.br/gSnbleWPy",
@@ -733,20 +748,5 @@
   "code": "shopee-299222557-21497457892",
   "note": "",
   "id": "p76"
- },
- {
-  "store": "shopee",
-  "price": 29.9,
-  "oldPrice": 100,
-  "url": "https://s.shopee.com.br/907ru1ZqAH",
-  "source": "group",
-  "time": "2026-12-29T12:56:04.969Z",
-  "coupon": null,
-  "name": "MINI AGENDA 2027 - 2 DIAS POR FOLHA agendinha de bolso agenda A6 agenda pequena Mine agenda caderneta mini agenda 2027",
-  "image": "/fotos/p75.webp",
-  "canonical": "https://shopee.com.br/product/383241425/22698217477",
-  "code": "shopee-383241425-22698217477",
-  "note": "",
-  "id": "p75"
  }
 ]
