@@ -1,7 +1,6 @@
 export type StoreKey =
   | "shopee"
   | "mercadolivre"
-  | "amazon"
   | "aliexpress"
   | "magazineluiza";
 
@@ -37,13 +36,6 @@ export const STORES: {
     color: "#ffe600",
     buttonBg: "#3483fa",
     buttonText: "#ffffff",
-  },
-  {
-    key: "amazon",
-    label: "Amazon",
-    color: "#ff9900",
-    buttonBg: "#ff9900",
-    buttonText: "#1a1a2e",
   },
   {
     key: "aliexpress",

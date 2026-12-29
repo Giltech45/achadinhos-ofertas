@@ -7,7 +7,16 @@ const counts: Record<string, number> = {};
 for (const p of products) counts[p.store] = (counts[p.store] ?? 0) + 1;
 
 const groupInvite = "https://chat.whatsapp.com/JLLhm0uC3mc8xmR0VPsKlb";
-const updatedAt = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo" });
+const updatedAt = new Date()
+  .toLocaleString("pt-BR", {
+    timeZone: "America/Sao_Paulo",
+    day: "2-digit",
+    month: "2-digit",
+    year: "numeric",
+    hour: "2-digit",
+    minute: "2-digit",
+  })
+  .replace(", ", " às ");
 const total = products.length;
 ---
 
@@ -16,10 +25,10 @@ const total = products.length;
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Achadinhos e Ofertas — Shopee, Mercado Livre, Amazon, AliExpress e Magalu</title>
+    <title>Achadinhos e Ofertas — Shopee, Mercado Livre, AliExpress e Magalu</title>
     <meta
       name="description"
-      content="Os melhores achados da internet com preço baixo de verdade, reunidos num só lugar: Shopee, Mercado Livre, Amazon, AliExpress e Magalu. Achou, clicou, comprou."
+      content="Os melhores achados da internet com preço baixo de verdade, reunidos num só lugar: Shopee, Mercado Livre, AliExpress e Magalu. Achou, clicou, comprou."
     />
     <style>
       :root {
@@ -259,7 +268,7 @@ const total = products.length;
           <span class="brand-mark">🛍️</span>
           <span>
             <span class="brand-name">Achadinhos <span>e Ofertas</span></span><br />
-            <span class="brand-sub">SHOPEE • MERCADO LIVRE • AMAZON • ALIEXPRESS • MAGALU</span>
+            <span class="brand-sub">SHOPEE • MERCADO LIVRE • ALIEXPRESS • MAGALU</span>
           </span>
         </a>
         <span class="topbar-spacer"></span>
@@ -272,8 +281,8 @@ const total = products.length;
         <span class="eyebrow">✨ Ofertas verificadas todos os dias</span>
         <h1>Os melhores <span>achadinhos</span><br />num só lugar</h1>
         <p>
-          Achados com preço baixo de verdade na Shopee, no Mercado Livre, na
-          Amazon, no AliExpress e na Magalu. Achou, clicou, comprou — sem
+          Achados com preço baixo de verdade na Shopee, no Mercado Livre,
+          no AliExpress e na Magalu. Achou, clicou, comprou — sem
           enrolação.
         </p>
         <div class="hero-cta">
@@ -282,7 +291,7 @@ const total = products.length;
         </div>
         <div class="hero-stats">
           <span><b>{total}</b> ofertas no ar</span>
-          <span><b>5</b> lojas</span>
+          <span><b>4</b> lojas</span>
           <span>Preços conferidos em <b>{updatedAt}</b></span>
         </div>
       </div>
@@ -383,8 +392,7 @@ const total = products.length;
           <a class="btn-group" href={groupInvite} target="_blank" rel="noopener">💬 Entrar no grupo grátis</a>
         </div>
         <p class="fine">
-          Preços conferidos em {updatedAt} e podem mudar. Confirme na loja antes de fechar o pedido.<br />
-          Os links desta página são de afiliado: se você comprar por eles, o site pode receber uma comissão, sem custo nenhum a mais para você.
+          Preços conferidos em {updatedAt} e podem mudar. Confirme na loja antes de fechar o pedido.
         </p>
       </div>
     </footer>
@@ -402,7 +410,7 @@ const total = products.length;
       const total = cards.length;
       let activeStore = "all";
 
-      const STORE_LABELS = { shopee: "Shopee", mercadolivre: "Mercado Livre", amazon: "Amazon", aliexpress: "AliExpress", magazineluiza: "Magalu" };
+      const STORE_LABELS = { shopee: "Shopee", mercadolivre: "Mercado Livre", aliexpress: "AliExpress", magazineluiza: "Magalu" };
 
       function apply() {
         const q = search.value.trim().toLowerCase();
