@@ -1,6 +1,20 @@
 [
  {
   "store": "shopee",
+  "price": 308.09,
+  "oldPrice": 380.36,
+  "url": "https://s.shopee.com.br/6VQY4EwFFw",
+  "source": "group",
+  "time": "2026-12-29T00:31:16.739Z",
+  "name": "Mini Smartphone Android 3.0 , 2GB RAM , 16GB , ROM , SIM Duplo , 3G , Wi-Fi , Bluetooth , Desbloqueio Facial , Portátil",
+  "image": "/fotos/p31.webp",
+  "canonical": "https://shopee.com.br/product/1006215031/55366741726",
+  "code": "shopee-1006215031-55366741726",
+  "note": "",
+  "id": "p31"
+ },
+ {
+  "store": "shopee",
   "price": 178.51,
   "oldPrice": null,
   "url": "https://s.shopee.com.br/907uZ5oqQ8",
