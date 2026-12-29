@@ -12,6 +12,7 @@ export interface Product {
   oldPrice: number | null;
   url: string;
   image: string | null;
+  coupon?: string | null;
   source?: string;
   time?: string | null;
 }
