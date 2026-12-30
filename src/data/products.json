@@ -1,5 +1,35 @@
 [
  {
+  "store": "shopee",
+  "price": 6954.9,
+  "oldPrice": null,
+  "url": "https://s.shopee.com.br/20yDM4mnlJ",
+  "source": "scheduled-send",
+  "time": "2026-12-30T23:43:12.197Z",
+  "coupon": null,
+  "name": "Placa de Video GeForce NVIDIA PALIT RTX5070 12GB INFINITY 3 GDDR7 NE75070019K9-GB2050S",
+  "image": "/fotos/p216.webp",
+  "canonical": "https://shopee.com.br/product/344381236/42431637417",
+  "code": "shopee-344381236-42431637417",
+  "note": "",
+  "id": "p216"
+ },
+ {
+  "store": "amazon",
+  "price": 864,
+  "oldPrice": null,
+  "url": "https://link.amazon/B07zBrwfh",
+  "source": "scheduled-send",
+  "time": "2026-12-30T23:42:11.322Z",
+  "coupon": null,
+  "name": "AMD Processador para desktop Ryzen 5 5600X 3.7GHz 6-Core AM4",
+  "image": "/fotos/p215.webp",
+  "canonical": "https://www.amazon.com.br/dp/B09SLYNMXB?th=1&linkCode=sl2&tag=gilbloodvga-20&linkId=937d773e67b489326532c3d381cc1a57&ref_=as_li_ss_tl&ascsubtag=srctok-7b98bfce6cee30b0&btn_type=ss&btn_ref=srctok-7b98bfce6cee30b0",
+  "code": "amazon-B09SLYNMXB",
+  "note": "",
+  "id": "p215"
+ },
+ {
   "store": "amazon",
   "price": 189,
   "oldPrice": null,
@@ -748,5 +778,35 @@
   "code": "shopee-1362302335-58254046357",
   "note": "",
   "id": "p159"
+ },
+ {
+  "store": "shopee",
+  "price": 49.9,
+  "oldPrice": 80.48,
+  "url": "https://s.shopee.com.br/9fNe0SfmxX",
+  "source": "group",
+  "time": "2026-12-30T16:01:17.039Z",
+  "coupon": null,
+  "name": "Kit Presente Caderneta Couro Personalizada + Caneta com Nome Caixa Elegante Presente Brinde Agenda",
+  "image": "/fotos/p214.webp",
+  "canonical": "https://shopee.com.br/product/243816539/49911082623",
+  "code": "shopee-243816539-49911082623",
+  "note": "",
+  "id": "p214"
+ },
+ {
+  "store": "shopee",
+  "price": 48.9,
+  "oldPrice": 72.99,
+  "url": "https://s.shopee.com.br/5LEem1cfYc",
+  "source": "group",
+  "time": "2026-12-30T14:56:10.793Z",
+  "coupon": null,
+  "name": "Agenda Personalizada 2027 com Logo Agenda com Data 1 Dia por Página Organização Feminina",
+  "image": "/fotos/p213.webp",
+  "canonical": "https://shopee.com.br/product/1628120489/58217389358",
+  "code": "shopee-1628120489-58217389358",
+  "note": "",
+  "id": "p213"
  }
 ]
