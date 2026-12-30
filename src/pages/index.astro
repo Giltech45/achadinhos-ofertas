@@ -41,16 +41,18 @@ const total = products.length;
         --navy: #0a1128;
         --navy-2: #0e1738;
         --navy-3: #131f4a;
+        --orange: #ee4d2d;
+        --orange-2: #ff6600;
         --gold: #d4af37;
         --gold-2: #f0c94f;
         --gold-soft: #e8c15a;
-        --text: #eef1f8;
-        --muted: #aab3cc;
+        --bg: #f4f6fb;
+        --surface: #ffffff;
+        --text: #141d33;
+        --muted: #5d6a85;
         --green: #25d366;
         --green-dark: #1da851;
-        --card: #101a3d;
-        --card-2: #0d1533;
-        --border: #22306b;
+        --border: #dfe4ee;
         --radius: 16px;
         --red: #ef4444;
       }
@@ -59,11 +61,15 @@ const total = products.length;
       body {
         margin: 0;
         font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-        background: var(--navy);
+        background: var(--bg);
         color: var(--text);
         line-height: 1.55;
       }
       a { color: inherit; }
+      /* O topo (topbar, hero e filtros) continua azul-marinho: as cores
+         claras de texto/borda só valem dentro dele. Fora do topo, o site
+         é claro (fundo #f4f6fb, texto escuro). */
+      .topbar, .hero, .toolbar { --text: #eef1f8; --muted: #aab3cc; --border: #22306b; }
       img { max-width: 100%; display: block; }
       .wrap { max-width: 1180px; margin: 0 auto; padding: 0 16px; }
       @media (min-width: 1600px) { .wrap { max-width: 1480px; } }
@@ -91,7 +97,7 @@ const total = products.length;
       }
       .brand-name { font-size: 19px; font-weight: 800; letter-spacing: 0.2px; line-height: 1.1; }
       .brand-name span {
-        background: linear-gradient(90deg, var(--gold-2), var(--gold));
+        background: linear-gradient(90deg, #ff6a3d, var(--orange));
         -webkit-background-clip: text; background-clip: text; color: transparent;
       }
       .brand-sub { font-size: 11.5px; color: var(--muted); letter-spacing: 0.4px; }
@@ -110,8 +116,8 @@ const total = products.length;
       .hero {
         position: relative; overflow: hidden;
         background:
-          radial-gradient(700px 320px at 15% -10%, rgba(212, 175, 55, 0.22), transparent 60%),
-          radial-gradient(600px 300px at 90% 0%, rgba(238, 77, 45, 0.14), transparent 55%),
+          radial-gradient(700px 320px at 15% -10%, rgba(238, 77, 45, 0.22), transparent 60%),
+          radial-gradient(600px 300px at 90% 0%, rgba(255, 102, 0, 0.16), transparent 55%),
           linear-gradient(180deg, var(--navy-2), var(--navy));
         border-bottom: 1px solid var(--border);
         padding: 52px 0 40px;
@@ -119,22 +125,22 @@ const total = products.length;
       }
       .eyebrow {
         display: inline-block; font-size: 12px; font-weight: 800; letter-spacing: 2.5px;
-        color: var(--gold-soft); text-transform: uppercase;
-        border: 1px solid rgba(212, 175, 55, 0.5); border-radius: 999px;
+        color: #ffb199; text-transform: uppercase;
+        border: 1px solid rgba(238, 77, 45, 0.55); border-radius: 999px;
         padding: 6px 14px; margin-bottom: 18px;
       }
       .hero h1 {
         margin: 0 0 12px; font-size: clamp(34px, 6vw, 56px); line-height: 1.05; font-weight: 900;
       }
       .hero h1 span {
-        background: linear-gradient(90deg, var(--gold-2), var(--gold) 55%, #fff3c4);
+        background: linear-gradient(90deg, #ff6a3d, var(--orange) 55%, #ffc4b0);
         -webkit-background-clip: text; background-clip: text; color: transparent;
       }
       .hero p { margin: 0 auto 22px; max-width: 640px; color: var(--muted); font-size: 17px; }
       .hero-cta { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
       .btn-ghost {
         display: inline-flex; align-items: center; gap: 8px;
-        border: 1px solid var(--gold); color: var(--gold-soft); font-weight: 700;
+        border: 1px solid rgba(255, 255, 255, 0.55); color: #ffffff; font-weight: 700;
         padding: 10px 18px; border-radius: 999px; text-decoration: none;
       }
       .hero-stats {
@@ -174,10 +180,10 @@ const total = products.length;
         border-radius: 999px; padding: 7px 13px; font-size: 13.5px; font-weight: 700;
         cursor: pointer; display: inline-flex; align-items: center; gap: 7px;
       }
-      .chip .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--gold); }
+      .chip .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--orange); }
       .chip .n { color: var(--muted); font-weight: 600; }
-      .chip.active { border-color: var(--gold); background: rgba(212, 175, 55, 0.14); color: var(--gold-soft); }
-      .chip.active .n { color: var(--gold-soft); }
+      .chip.active { border-color: var(--orange); background: rgba(238, 77, 45, 0.18); color: #ffb199; }
+      .chip.active .n { color: #ffb199; }
       .count-line { margin: 18px 0 0; color: var(--muted); font-size: 14px; }
       .count-line b { color: var(--text); }
 
@@ -187,14 +193,14 @@ const total = products.length;
         grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
       }
       .card {
-        background: linear-gradient(180deg, var(--card), var(--card-2));
+        background: var(--surface);
         border: 1px solid var(--border); border-radius: var(--radius);
         overflow: hidden; display: flex; flex-direction: column;
         transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
       }
       .card:hover {
-        transform: translateY(-3px); border-color: var(--gold);
-        box-shadow: 0 14px 30px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(212, 175, 55, 0.35);
+        transform: translateY(-3px); border-color: var(--orange);
+        box-shadow: 0 14px 30px rgba(16, 24, 64, 0.14), 0 0 0 1px rgba(238, 77, 45, 0.35);
       }
       .photo { position: relative; background: #f4f6fb; aspect-ratio: 1; overflow: hidden; }
       .photo img { width: 100%; height: 100%; object-fit: contain; padding: 10px; }
@@ -220,9 +226,9 @@ const total = products.length;
       }
       .prices { margin-top: auto; }
       .old-price { color: var(--muted); font-size: 13.5px; text-decoration: line-through; }
-      .price { font-size: 22px; font-weight: 900; color: var(--gold-2); line-height: 1.2; }
+      .price { font-size: 22px; font-weight: 900; color: var(--orange); line-height: 1.2; }
       .price small { font-size: 13px; font-weight: 700; color: var(--muted); }
-      .coupon { font-size: 13.5px; font-weight: 700; color: var(--gold-2); margin-top: 2px; }
+      .coupon { font-size: 13.5px; font-weight: 700; color: var(--orange); margin-top: 2px; }
       .btn-offer {
         display: block; text-align: center; font-weight: 800; text-decoration: none;
         padding: 11px 14px; border-radius: 11px; margin-top: 4px;
@@ -246,12 +252,12 @@ const total = products.length;
       .how p.sub { text-align: center; color: var(--muted); margin: 0 0 20px; }
       .steps { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
       .step {
-        background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+        background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
         padding: 18px;
       }
       .step .num {
         width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center;
-        background: rgba(212, 175, 55, 0.16); color: var(--gold-2); font-weight: 900; margin-bottom: 10px;
+        background: rgba(238, 77, 45, 0.12); color: var(--orange); font-weight: 900; margin-bottom: 10px;
       }
       .step h3 { margin: 0 0 6px; font-size: 16px; }
       .step p { margin: 0; color: var(--muted); font-size: 14px; }
