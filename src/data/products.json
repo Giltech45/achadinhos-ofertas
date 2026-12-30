@@ -1,6 +1,21 @@
 [
  {
   "store": "shopee",
+  "price": 43.9,
+  "oldPrice": 69.9,
+  "url": "https://s.shopee.com.br/6VQWvQjMF2",
+  "source": "group",
+  "time": "2026-12-30T02:45:27.926Z",
+  "coupon": null,
+  "name": "AGENDA 2026 - AGENDA PERSONALIZADA 2026 - AGENDA COM NOME- AGENDA DATADA",
+  "image": "/fotos/p141.webp",
+  "canonical": "https://shopee.com.br/product/1574866358/23893687978",
+  "code": "shopee-1574866358-23893687978",
+  "note": "",
+  "id": "p141"
+ },
+ {
+  "store": "shopee",
   "price": 54.99,
   "oldPrice": 64.69,
   "url": "https://s.shopee.com.br/70MrreptiI",
@@ -733,20 +748,5 @@
   "code": "shopee-627750190-58200362396",
   "note": "",
   "id": "p92"
- },
- {
-  "store": "shopee",
-  "price": 21.9,
-  "oldPrice": 36.5,
-  "url": "https://s.shopee.com.br/50bmnC4vxF",
-  "source": "group",
-  "time": "2026-12-29T15:05:56.859Z",
-  "coupon": null,
-  "name": "Mouse Home Office Sem Fio - Bateria Interna Recarregável e LED RGB Wireless",
-  "image": "/fotos/p90.webp",
-  "canonical": "https://shopee.com.br/product/1351555956/58200908577",
-  "code": "shopee-1351555956-58200908577",
-  "note": "",
-  "id": "p90"
  }
 ]
