@@ -20,6 +20,7 @@ export interface Product {
 export const STORES: {
   key: StoreKey;
   label: string;
+  prep: string;
   color: string;
   buttonBg: string;
   buttonText: string;
@@ -27,6 +28,7 @@ export const STORES: {
   {
     key: "shopee",
     label: "Shopee",
+    prep: "na",
     color: "#ee4d2d",
     buttonBg: "#ee4d2d",
     buttonText: "#ffffff",
@@ -34,6 +36,7 @@ export const STORES: {
   {
     key: "mercadolivre",
     label: "Mercado Livre",
+    prep: "no",
     color: "#ffe600",
     buttonBg: "#ee4d2d",
     buttonText: "#ffffff",
@@ -41,6 +44,7 @@ export const STORES: {
   {
     key: "aliexpress",
     label: "AliExpress",
+    prep: "no",
     color: "#e62e04",
     buttonBg: "#ee4d2d",
     buttonText: "#ffffff",
@@ -48,6 +52,7 @@ export const STORES: {
   {
     key: "magazineluiza",
     label: "Magalu",
+    prep: "na",
     color: "#0086ff",
     buttonBg: "#ee4d2d",
     buttonText: "#ffffff",
