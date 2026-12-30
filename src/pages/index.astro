@@ -68,8 +68,11 @@ const total = products.length;
       a { color: inherit; }
       /* O topo (topbar, hero e filtros) continua azul-marinho: as cores
          claras de texto/borda só valem dentro dele. Fora do topo, o site
-         é claro (fundo #f4f6fb, texto escuro). */
-      .topbar, .hero, .toolbar { --text: #eef1f8; --muted: #aab3cc; --border: #22306b; }
+         é claro (fundo #f4f6fb, texto escuro). O `color` abaixo é
+         essencial: sem ele, os textos herdam a cor escura do `body`
+         (#141d33) e somem sobre o azul-marinho — foi o bug de 30/12/2026
+         ("Achadinhos", "Os melhores" e "num só lugar" invisíveis). */
+      .topbar, .hero, .toolbar { --text: #eef1f8; --muted: #aab3cc; --border: #22306b; color: var(--text); }
       img { max-width: 100%; display: block; }
       .wrap { max-width: 1180px; margin: 0 auto; padding: 0 16px; }
       @media (min-width: 1600px) { .wrap { max-width: 1480px; } }
@@ -78,7 +81,10 @@ const total = products.length;
       /* Topo */
       .topbar {
         position: sticky; top: 0; z-index: 20;
-        background: rgba(10, 17, 40, 0.92);
+        /* Fundo sólido (era rgba 0.92): sobre o conteúdo claro, o navy
+           translúcido clareava e o gradiente laranja da marca caía para
+           4.25:1; sólido, fica em 5.10:1. Mesma cor aprovada (#0a1128). */
+        background: var(--navy);
         backdrop-filter: blur(8px);
         border-bottom: 1px solid var(--border);
       }
