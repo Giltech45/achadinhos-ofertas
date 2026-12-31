@@ -360,7 +360,22 @@ const total = products.length;
                 <div class="prices">
                   {p.oldPrice && p.oldPrice > p.price && <div class="old-price">{brl(p.oldPrice)}</div>}
                   <div class="price">{brl(p.price)} <small>à vista</small></div>
-                  {p.coupon && <div class="coupon">🎟️ Cupom: <b>{p.coupon}</b></div>}
+                  {/* Linha de cupom (30/12/2026 — a pedido do Giltech):
+                      só aparece quando o produto tem cupom no tap. Amazon:
+                      o texto sai como está ("🎟️ Resgate o cupom no
+                      anúncio"), sem o prefixo "Cupom:" e sem link, porque
+                      na Amazon o resgate é na própria página do produto.
+                      Nas outras lojas sai "🎟️ Cupom: CÓDIGO", igual ao
+                      post do grupo. Sem cupom, nada muda no card. */}
+                  {p.coupon && (
+                    <div class="coupon">
+                      {p.store === "amazon" ? (
+                        <>🎟️ {p.coupon}</>
+                      ) : (
+                        <>🎟️ Cupom: <b>{p.coupon}</b></>
+                      )}
+                    </div>
+                  )}
                 </div>
                 <a class="btn-offer" href={p.url} target="_blank" rel="nofollow sponsored noopener" style={`background:${s.buttonBg};color:${s.buttonText}`}>
                   Ver oferta {s.prep} {s.label} →
