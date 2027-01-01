@@ -367,16 +367,24 @@ const total = products.length;
                       anúncio"), sem o prefixo "Cupom:" e sem link, porque
                       na Amazon o resgate é na própria página do produto.
                       Nas outras lojas sai "🎟️ Cupom: CÓDIGO", igual ao
-                      post do grupo. Sem cupom, nada muda no card. */}
+                      post do grupo. Sem cupom, nada muda no card.
+                      Moedas do AliExpress (01/01/2027 — a pedido do
+                      Giltech): quando o produto tem moedas, elas vão na
+                      mesma linha do cupom ("🎟️ Cupom: 11AE04 + 162
+                      moedas no APP"); com moedas e sem cupom, só a linha
+                      das moedas. Sem moedas, nada muda no card. */}
                   {p.coupon && (
                     <div class="coupon">
                       {p.store === "amazon" ? (
                         <>🎟️ {p.coupon}</>
                       ) : (
-                        <>🎟️ Cupom: <b>{p.coupon}</b></>
+                        <>🎟️ Cupom: <b>{p.coupon}</b>{p.coins ? <> + {p.coins} moedas no APP</> : null}</>
                       )}
                     </div>
                   )}
+                  {!p.coupon && p.coins ? (
+                    <div class="coupon">+ {p.coins} moedas no APP</div>
+                  ) : null}
                 </div>
                 <a class="btn-offer" href={p.url} target="_blank" rel="nofollow sponsored noopener" style={`background:${s.buttonBg};color:${s.buttonText}`}>
                   Ver oferta {s.prep} {s.label} →

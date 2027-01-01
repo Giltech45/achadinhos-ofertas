@@ -14,6 +14,9 @@ export interface Product {
   url: string;
   image: string | null;
   coupon?: string | null;
+  // Moedas do AliExpress (01/01/2027 — a pedido do Giltech): quantas
+  // moedas a oferta dá no app; só existe quando o tap trouxe o valor.
+  coins?: number | null;
   source?: string;
   time?: string | null;
 }
